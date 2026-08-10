@@ -14,7 +14,7 @@ module SurveyorGui
       Dir.glob(root + "/lib/surveyor_gui/**/*.rb").sort.each do |c|
         next if c.end_with?('/engine.rb', '/version.rb')
 
-        load c
+        require c
       end
       Dir.glob(root + "/surveyor_gui/models/*.rb").each do |c|
         load c
