@@ -24,7 +24,7 @@ Gem::Specification.new do |s|
   end
 
   if s.respond_to? :add_runtime_dependency then
-    s.add_runtime_dependency(%q<rails>.freeze, [">= 6.0", "< 6.2"])
+    s.add_runtime_dependency(%q<rails>.freeze, [">= 6.0", "< 7.3"])
     s.add_runtime_dependency(%q<dynamic_form>.freeze, ["~> 1.1.4"])
     s.add_runtime_dependency(%q<jquery-rails>.freeze, [">= 0"])
     s.add_runtime_dependency(%q<jquery-ui-rails>.freeze, [">= 0"])
@@ -54,7 +54,7 @@ Gem::Specification.new do |s|
     s.add_runtime_dependency(%q<lazy_high_charts>.freeze, [">= 0"])
     s.add_runtime_dependency(%q<tinymce-rails>.freeze, ["= 4.8.3"])
   else
-    s.add_dependency(%q<rails>.freeze, [">= 6.0", "< 6.2"])
+    s.add_dependency(%q<rails>.freeze, [">= 6.0", "< 7.3"])
     s.add_dependency(%q<dynamic_form>.freeze, ["~> 1.1.4"])
     s.add_dependency(%q<jquery-rails>.freeze, [">= 0"])
     s.add_dependency(%q<jquery-ui-rails>.freeze, [">= 0"])
