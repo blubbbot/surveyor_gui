@@ -11,6 +11,11 @@ module SurveyorGui
     config.autoload_paths << root
 
     config.to_prepare do
+      Dir.glob(root + "/lib/surveyor_gui/**/*.rb").sort.each do |c|
+        next if c.end_with?('/engine.rb', '/version.rb')
+
+        load c
+      end
       Dir.glob(root + "/surveyor_gui/models/*.rb").each do |c|
         load c
       end
