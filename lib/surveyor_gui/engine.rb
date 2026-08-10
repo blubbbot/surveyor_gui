@@ -12,18 +12,18 @@ module SurveyorGui
 
     config.to_prepare do
       Dir.glob(root + "/surveyor_gui/models/*.rb").each do |c|
-        require_dependency(c)
+        load c
       end
       Dir.glob(root + "/surveyor_gui/helpers/*.rb").each do |c|
-        require_dependency(c)
+        load c
       end
       Dir.glob(root + "app/facades/*.rb").each do |c|
-        require_dependency(c)
+        load c
       end
       c = Dir.glob(File.expand_path('../',root)+'/app/controllers/surveyor_controller.rb').first
-      require_dependency(c)
+      load c
       Dir.glob(File.expand_path('../',root)+'/app/models/*.rb').each do |c|
-        require_dependency(c)
+        load c
       end
     end
     initializer "surveyor_gui.assets.precompile" do |app|
