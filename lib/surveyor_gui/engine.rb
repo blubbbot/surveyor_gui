@@ -17,10 +17,10 @@ module SurveyorGui
         require c
       end
       Dir.glob(root + "/surveyor_gui/models/*.rb").each do |c|
-        load c
+        require c
       end
       Dir.glob(root + "/surveyor_gui/helpers/*.rb").each do |c|
-        load c
+        require c
       end
       Dir.glob(root + "app/facades/*.rb").each do |c|
         load c
